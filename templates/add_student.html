@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add Student Information</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <h1>Student Portal - Admin</h1>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <div class="welcome">
+            <h2>Add New Student</h2>
+            <p>Enter the student academic information below.</p>
+        </div>
+
+        <!-- Student Form -->
+        <div class="form-card">
+
+            <form action="/admin/students/add" method="POST">
+
+                <h2>Student Information</h2>
+
+                <div class="form-group">
+                    <label>Student Name</label>
+                    <input
+                        type="text"
+                        name="Name"
+                        placeholder="Enter student name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label>Student Email</label>
+                    <input
+                        type="email"
+                        name="student_email"
+                        placeholder="Enter student email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label>Attendance (%)</label>
+                    <input
+                        type="number"
+                        name="Attendence"
+                        placeholder="Enter attendance"
+                        min="0"
+                        max="100"
+                        step="0.01"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label>Branch</label>
+                    <input
+                        type="text"
+                        name="Branch"
+                        placeholder="Enter branch"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label>Year</label>
+                    <input
+                        type="number"
+                        name="Year"
+                        placeholder="Enter year"
+                        min="1"
+                        max="5"
+                        required>
+                </div>
+
+                <button type="submit">
+                    Add Student Information
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Logout -->
+    <a href="/logout" class="logout">Logout</a>
+
+</body>
+</html>

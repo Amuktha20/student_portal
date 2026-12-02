@@ -1,4 +1,19 @@
-.env
-__pycache__/
+# Virtual environment
 student/
-user.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# SQLite database
+users.db
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
